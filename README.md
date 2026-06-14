@@ -1,2 +1,2 @@
 # Agentic-AI-Projects
-In this repository  i am adding my agentic ai projects
+In this repository I have added agentic ai projects
